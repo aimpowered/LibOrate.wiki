@@ -113,7 +113,7 @@ We collect requirements via GitHub Issues and discussion with stakeholders. Each
 
 ### ✅ Evidence:
 
-- Snyk Code scan results showing no any issues in code. Please see `snyk_report.pdf` for full report.
+- Snyk Code scan results showing no any issues in code. Please see [`snyk_report`](https://github.com/aimpowered/LibOrate/actions/runs/17255433618/artifacts/3859488253) for full report.
 
   ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_11.jpeg)
 
@@ -137,7 +137,7 @@ We collect requirements via GitHub Issues and discussion with stakeholders. Each
 
   ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_17.png)
 
-- OWASP ZAP scan summary for staging. Please see `zap_report.pdf` for full report.
+- OWASP ZAP scan summary for staging. Please see [`zap_report`](https://github.com/aimpowered/LibOrate/actions/runs/17255433620/artifacts/3859657460) for full report.
 
   ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_18.jpeg)
 
