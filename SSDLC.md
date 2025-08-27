@@ -165,3 +165,6 @@ We collect requirements via GitHub Issues and discussion with stakeholders. Each
   ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_22.png)
 
   ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_23.png)
+
+> [!WARNING]
+> If you need to submit for zoom app application, please convert report html file (snyk_report and zap_report) to pdf and remove above link for snyk_report and zap_report.
