@@ -26,9 +26,9 @@ We collect requirements via GitHub Issues and discussion with stakeholders. Each
 
 - Screenshot of GitHub Issues with security labels and acceptance criteria
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_01.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_01.png)
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_02.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_02.png)
 
 ## 3. Design
 
@@ -41,17 +41,17 @@ We collect requirements via GitHub Issues and discussion with stakeholders. Each
 
 - Threat modeling diagram screenshot
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_03.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_03.png)
 
 - Login via zoom OAuth flow diagram screenshot and compare with login via user/pass flow
 
   - Login via user/pass flow:
 
-    ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_04.png)
+    ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_04.png)
 
   - Login via zoom OAuth flow:
 
-    ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_05.png)
+    ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_05.png)
 
 ## 4. Implementation
 
@@ -63,11 +63,11 @@ We collect requirements via GitHub Issues and discussion with stakeholders. Each
 
 - Screenshot of PR with security checklist template
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_06.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_06.png)
 
 - Approved PR screenshot with reviewer notes
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_07.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_07.png)
 
 ## 5. Testing
 
@@ -81,13 +81,13 @@ We collect requirements via GitHub Issues and discussion with stakeholders. Each
 
   - Unit tests
 
-    ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_08.png)
+    ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_08.png)
 
   - Cypress E2E tests
 
-    ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_09.png)
+    ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_09.png)
 
-    ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_10.png)
+    ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_10.png)
 
 ## 6. Security Verification (SAST, DAST, Dependency Scanning)
 
@@ -115,31 +115,31 @@ We collect requirements via GitHub Issues and discussion with stakeholders. Each
 
 - Snyk Code scan results showing no any issues in code. Please see [`snyk_report`](https://github.com/aimpowered/LibOrate/actions/runs/17255433618/artifacts/3859488253) for full report.
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_11.jpeg)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_11.jpeg)
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_12.jpeg)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_12.jpeg)
 
 - Github CodeQL scan results showing no high/critical vulnerabilities in code
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_13.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_13.png)
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_14.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_14.png)
 
 - GitHub Dependency Review report with no critical issues
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_15.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_15.png)
 
 - Run `npm audit` on every PR
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_16.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_16.png)
 
 - Every PR is scanned for critical vulnerabilities using Snyk Code and Github CodeQL and Github Dependency Review.
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_17.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_17.png)
 
 - OWASP ZAP scan summary for staging. Please see [`zap_report`](https://github.com/aimpowered/LibOrate/actions/runs/17255433620/artifacts/3859657460) for full report.
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_18.jpeg)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_18.jpeg)
 
 ## 7. Deployment & Release
 
@@ -154,17 +154,17 @@ We collect requirements via GitHub Issues and discussion with stakeholders. Each
 
 - Screenshot of GitHub Actions workflow to execute unit and E2E tests automatically
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_19.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_19.png)
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_20.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_20.png)
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_21.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_21.png)
 
 - Screenshot of GitHub Actions workflow to deploy to production
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_22.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_22.png)
 
-  ![](https://github.com/aimpowered/LibOrate/blob/fix_ut/security/images/SSDLC_23.png)
+  ![](https://github.com/aimpowered/LibOrate/blob/main/security/images/SSDLC_23.png)
 
 > [!WARNING]
 > If you need to submit for zoom app application, please convert report html file (snyk_report and zap_report) to pdf and remove above link for snyk_report and zap_report.
